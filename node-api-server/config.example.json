@@ -1,0 +1,13 @@
+{
+  "aws": {
+    "region": "us-east-1",
+    "accessKeyId": "YOUR_AWS_ACCESS_KEY_ID",
+    "secretAccessKey": "YOUR_AWS_SECRET_ACCESS_KEY",
+    "CLUSTER_NAME": "deployr-cluster",
+    "TASK_NAME": "deployr-build-task",
+    "subnets": ["subnet-xxxxxxxx", "subnet-yyyyyyyy"],
+    "securityGroups": ["sg-xxxxxxxx"]
+  },
+  "redisUrl": "redis://localhost:6379",
+  "reverseProxyUrl": "localhost:8000"
+}
